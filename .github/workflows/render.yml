@@ -1,0 +1,94 @@
+name: Renderizar Reels
+
+# Roda na mao: Actions -> Renderizar Reels -> Run workflow -> informe os codigos (ex.: D04,D05).
+# Ou automatico: todo push que mexer em leva3/*.txt renderiza os codigos alterados.
+on:
+  workflow_dispatch:
+    inputs:
+      codigos:
+        description: "Codigos dos Reels separados por virgula (ex.: D04,D05,S01)"
+        required: true
+  push:
+    branches: [main]
+    paths:
+      - "leva3/*.txt"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Definir codigos
+        id: cod
+        run: |
+          if [ -n "${{ github.event.inputs.codigos }}" ]; then
+            C="${{ github.event.inputs.codigos }}"
+          else
+            C=$(git diff --name-only HEAD~1 HEAD -- 'leva3/*.txt' | xargs -r -n1 basename | sed 's/\.txt$//' | paste -sd, -)
+          fi
+          C=$(echo "$C" | tr -d ' ' | tr '[:lower:]' '[:upper:]')
+          echo "Codigos: $C"
+          echo "lista=$C" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.cod.outputs.lista != ''
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+
+      - uses: actions/setup-python@v5
+        if: steps.cod.outputs.lista != ''
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        if: steps.cod.outputs.lista != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2 fonts-noto-color-emoji > /dev/null
+          pip install -q edge-tts
+          cd remotion && npm ci --no-audit --no-fund
+
+      - name: Ajustar caminhos dos scripts (Windows -> Linux)
+        if: steps.cod.outputs.lista != ''
+        run: python ci/ajustar_caminhos.py
+
+      - name: Narracao (edge-tts) e montagem das cenas
+        if: steps.cod.outputs.lista != ''
+        run: |
+          KS=$(echo "${{ steps.cod.outputs.lista }}" | tr ',' ' ')
+          python leva3/words.py $KS
+          python leva3/prep.py $KS
+
+      - name: Renderizar
+        if: steps.cod.outputs.lista != ''
+        run: |
+          cd remotion
+          mkdir -p out
+          for k in $(echo "${{ steps.cod.outputs.lista }}" | tr ',' ' '); do
+            echo "::group::Render $k"
+            npx remotion render src/index.js Reel "out/$k.mp4" --props="props/$k.json" \
+              --codec=h264 --video-bitrate=1350K --log=error --concurrency=100%
+            ls -la "out/$k.mp4"
+            echo "::endgroup::"
+          done
+
+      - name: Entregar os MP4
+        if: steps.cod.outputs.lista != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_number }}
+          path: remotion/out/*.mp4
+          retention-days: 14

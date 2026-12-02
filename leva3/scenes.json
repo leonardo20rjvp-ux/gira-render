@@ -1,0 +1,4785 @@
+{
+ "L01": {
+  "title": "Exu e a encruzilhada",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    70,
+    10,
+    10
+   ],
+   "bg2": [
+    11,
+    1,
+    1
+   ],
+   "accent": [
+    235,
+    70,
+    55
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Exu",
+     "size": 220
+    },
+    "small": {
+     "text": "o dono da encruzilhada"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "sem casa\nsem ofício\nsem riqueza",
+     "size": 100
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "16 anos",
+     "size": 190
+    },
+    "small": {
+     "text": "observando Oxalá"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "a encruzilhada",
+     "size": 110
+    },
+    "small": {
+     "text": "recebendo as oferendas"
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "ninguém passa\nsem saudar Exu",
+     "size": 90
+    },
+    "c": 12
+   },
+   {
+    "big": {
+     "text": "Laroiê!",
+     "size": 170
+    },
+    "small": {
+     "text": "ganhou observando"
+    },
+    "c": 14
+   }
+  ]
+ },
+ "L02": {
+  "title": "Por que Exu come primeiro",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    70,
+    10,
+    10
+   ],
+   "bg2": [
+    11,
+    1,
+    1
+   ],
+   "accent": [
+    235,
+    70,
+    55
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Exu come\nprimeiro",
+     "size": 130
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "fome\nsem fim",
+     "size": 150
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "Ogum é\nchamado",
+     "size": 120
+    },
+    "small": {
+     "text": "pra salvar a Terra"
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "o oráculo",
+     "size": 130
+    },
+    "small": {
+     "text": "Exu queria atenção"
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "em toda oferenda\nExu come primeiro",
+     "size": 85
+    },
+    "c": 11
+   },
+   {
+    "big": {
+     "text": "Na tua casa\né assim?",
+     "size": 110
+    },
+    "c": 13
+   }
+  ]
+ },
+ "L03": {
+  "title": "Ogum e o segredo do ferro",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    12,
+    28,
+    62
+   ],
+   "bg2": [
+    2,
+    4,
+    10
+   ],
+   "accent": [
+    110,
+    165,
+    240
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "pau · pedra\nmetal mole",
+     "size": 110
+    },
+    "small": {
+     "text": "as ferramentas do começo"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "todos\nfalharam",
+     "size": 140
+    },
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "FERRO",
+     "size": 200
+    },
+    "small": {
+     "text": "o segredo de Ogum"
+    },
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "a forja",
+     "size": 150
+    },
+    "small": {
+     "text": "ensinada aos homens"
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "Ogunhê!",
+     "size": 170
+    },
+    "small": {
+     "text": "senhor dos caminhos abertos"
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L04": {
+  "title": "Obaluaê e a pipoca",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    45,
+    34,
+    20
+   ],
+   "bg2": [
+    7,
+    5,
+    3
+   ],
+   "accent": [
+    225,
+    205,
+    150
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "a pipoca\nde Obaluaê",
+     "size": 120
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "feridas\ne vergonha",
+     "size": 120
+    },
+    "c": 1
+   },
+   {
+    "big": {
+     "text": "a roupa\nde palha",
+     "size": 130
+    },
+    "small": {
+     "text": "presente de Ogum"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "o vento\nde Iansã",
+     "size": 130
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "doburu",
+     "size": 170
+    },
+    "small": {
+     "text": "a pipoca sagrada"
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "Atotô!",
+     "size": 180
+    },
+    "c": 11
+   }
+  ]
+ },
+ "L05": {
+  "title": "Ossaim e as folhas",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    12,
+    45,
+    22
+   ],
+   "bg2": [
+    2,
+    7,
+    3
+   ],
+   "accent": [
+    130,
+    210,
+    100
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Ossaim",
+     "size": 190
+    },
+    "small": {
+     "text": "o dono das folhas"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Xangô manda\nIansã soltar\no vento",
+     "size": 100
+    },
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "Euê uassá!",
+     "size": 140
+    },
+    "small": {
+     "text": "e as folhas voltaram"
+    },
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "uma folha\npara cada orixá",
+     "size": 100
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "Kosi ewé,\nkosi orixá",
+     "size": 110
+    },
+    "small": {
+     "text": "sem folha, não há orixá"
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L06": {
+  "title": "Nanã e o barro",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    42,
+    16,
+    52
+   ],
+   "bg2": [
+    7,
+    2,
+    8
+   ],
+   "accent": [
+    200,
+    150,
+    230
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "do que\nfomos feitos?",
+     "size": 110
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "ar · madeira\npedra · fogo",
+     "size": 100
+    },
+    "small": {
+     "text": "nada deu certo"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "a lama\ndo fundo do lago",
+     "size": 100
+    },
+    "small": {
+     "text": "o barro de Nanã"
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "o barro\nvolta pra Nanã",
+     "size": 110
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "Salubá!",
+     "size": 180
+    },
+    "c": 13
+   }
+  ]
+ },
+ "L07": {
+  "title": "O caçador de uma flecha",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    8,
+    48,
+    38
+   ],
+   "bg2": [
+    1,
+    8,
+    6
+   ],
+   "accent": [
+    90,
+    210,
+    160
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Oxóssi",
+     "size": 200
+    },
+    "small": {
+     "text": "de onde vem o nome?"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "o pássaro\ndas Iá Mi",
+     "size": 120
+    },
+    "c": 1
+   },
+   {
+    "big": {
+     "text": "20 · 40 · 50\nflechas",
+     "size": 110
+    },
+    "small": {
+     "text": "todas erradas"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "1 flecha",
+     "size": 200
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "Oxô é popular",
+     "size": 110
+    },
+    "small": {
+     "text": "Oxóssi"
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "Okê Arô!",
+     "size": 170
+    },
+    "small": {
+     "text": "uma flecha só, mas a certa"
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L08": {
+  "title": "Oxumarê e o arco-íris",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    18,
+    40,
+    28
+   ],
+   "bg2": [
+    3,
+    6,
+    4
+   ],
+   "accent": [
+    235,
+    205,
+    70
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "arco-íris",
+     "size": 160
+    },
+    "small": {
+     "text": "tem orixá aí"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "a faca\nde bronze",
+     "size": 130
+    },
+    "small": {
+     "text": "cortando a Chuva"
+    },
+    "c": 1
+   },
+   {
+    "big": {
+     "text": "Olodumare\ncego",
+     "size": 120
+    },
+    "small": {
+     "text": "curado por Oxumarê"
+    },
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "as sete cores",
+     "size": 120
+    },
+    "small": {
+     "text": "o rastro de Oxumarê"
+    },
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "Arroboboi!",
+     "size": 150
+    },
+    "c": 7
+   }
+  ]
+ },
+ "L09": {
+  "title": "Obá, Oxum e a orelha",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    62,
+    24,
+    10
+   ],
+   "bg2": [
+    10,
+    4,
+    1
+   ],
+   "accent": [
+    235,
+    155,
+    65
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Obá",
+     "size": 220
+    },
+    "small": {
+     "text": "a mão na orelha"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Obá × Oxum",
+     "size": 130
+    },
+    "small": {
+     "text": "esposas de Xangô"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "\"são as\nminhas orelhas\"",
+     "size": 100
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "a orelha\nno prato",
+     "size": 120
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "dois rios\nem guerra",
+     "size": 120
+    },
+    "small": {
+     "text": "Oxum e Obá, Nigéria"
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "Obá Xirê!",
+     "size": 170
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L10": {
+  "title": "Iansã e os seus poderes",
+  "tag": "MITOS DOS ORIXÁS",
+  "theme": {
+   "bg1": [
+    72,
+    14,
+    22
+   ],
+   "bg2": [
+    12,
+    2,
+    3
+   ],
+   "accent": [
+    245,
+    125,
+    85
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "espada · raio\nvento · eguns",
+     "size": 100
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Ogum → espada\nOxaguiã → escudo\nExu → fogo",
+     "size": 85
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "Oxóssi → caça\nLogun → rios",
+     "size": 90
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "Xangô",
+     "size": 180
+    },
+    "small": {
+     "text": "o raio e a justiça"
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "ela conquistou",
+     "size": 110
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "Eparrei!",
+     "size": 170
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L11": {
+  "title": "Exu não é o diabo",
+  "tag": "FUNDAMENTOS",
+  "theme": {
+   "bg1": [
+    70,
+    10,
+    10
+   ],
+   "bg2": [
+    11,
+    1,
+    1
+   ],
+   "accent": [
+    235,
+    70,
+    55
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Exu não é\no diabo",
+     "size": 130
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "diabo = figura\ncristã",
+     "size": 110
+    },
+    "small": {
+     "text": "não existe inferno iorubá"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "mensageiro\ncaminhos\nmovimento",
+     "size": 100
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "a confusão\nveio de fora",
+     "size": 110
+    },
+    "small": {
+     "text": "o olhar colonizador"
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "\"cada um vê Exu\ncomo vê a si mesmo\"",
+     "size": 80
+    },
+    "small": {
+     "text": "Vagner Òkè"
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "Laroiê!",
+     "size": 170
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L12": {
+  "title": "Orí",
+  "tag": "FUNDAMENTOS",
+  "theme": {
+   "bg1": [
+    28,
+    22,
+    14
+   ],
+   "bg2": [
+    4,
+    3,
+    2
+   ],
+   "accent": [
+    212,
+    175,
+    105
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "Orí",
+     "size": 240
+    },
+    "small": {
+     "text": "a cabeça sagrada"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "cabeça\n+ destino",
+     "size": 140
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "Ajalá",
+     "size": 180
+    },
+    "small": {
+     "text": "o oleiro do Orum"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "orixá nenhum\nvai contra o Orí",
+     "size": 95
+    },
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "borí",
+     "size": 200
+    },
+    "small": {
+     "text": "dar de comer à cabeça"
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "cuida da\ncabeça",
+     "size": 130
+    },
+    "c": 9
+   }
+  ]
+ },
+ "L13": {
+  "title": "A cumeeira",
+  "tag": "FUNDAMENTOS",
+  "theme": {
+   "bg1": [
+    28,
+    22,
+    14
+   ],
+   "bg2": [
+    4,
+    3,
+    2
+   ],
+   "accent": [
+    212,
+    175,
+    105
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "olha\npra cima",
+     "size": 140
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "a cumeeira",
+     "size": 140
+    },
+    "small": {
+     "text": "o centro de força da casa"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "para-raio\nespiritual",
+     "size": 120
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "o axé\nplantado no chão",
+     "size": 100
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "Xangô\nOxóssi",
+     "size": 140
+    },
+    "small": {
+     "text": "os donos das cumeeiras antigas"
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "Tu sabia?",
+     "size": 140
+    },
+    "c": 9
+   }
+  ]
+ },
+ "L14": {
+  "title": "Iaô",
+  "tag": "FUNDAMENTOS",
+  "theme": {
+   "bg1": [
+    28,
+    22,
+    14
+   ],
+   "bg2": [
+    4,
+    3,
+    2
+   ],
+   "accent": [
+    212,
+    175,
+    105
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "iaô",
+     "size": 240
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "recém-\niniciado",
+     "size": 130
+    },
+    "c": 1
+   },
+   {
+    "big": {
+     "text": "\"mãe do segredo\"",
+     "size": 110
+    },
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "vodunsi\nmuzenza",
+     "size": 130
+    },
+    "small": {
+     "text": "Jeje · Angola"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "quem renova\no axé",
+     "size": 110
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "todo mais velho\num dia foi iaô",
+     "size": 90
+    },
+    "c": 9
+   }
+  ]
+ },
+ "L15": {
+  "title": "São Jorge é Ogum?",
+  "tag": "FUNDAMENTOS",
+  "theme": {
+   "bg1": [
+    12,
+    28,
+    62
+   ],
+   "bg2": [
+    2,
+    4,
+    10
+   ],
+   "accent": [
+    110,
+    165,
+    240
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "São Jorge\né Ogum?",
+     "size": 130
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "sincretismo",
+     "size": 130
+    },
+    "small": {
+     "text": "o disfarce pra sobreviver"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "Ogum → S. Jorge\nIansã → S. Bárbara\nOxalá → Bonfim",
+     "size": 80
+    },
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "Umbanda × Candomblé",
+     "size": 90
+    },
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "as duas posições\nsão respeitadas",
+     "size": 90
+    },
+    "c": 8
+   },
+   {
+    "big": {
+     "text": "E na tua casa?",
+     "size": 120
+    },
+    "c": 9
+   }
+  ]
+ },
+ "L16": {
+  "title": "O vaso das 7 ervas",
+  "tag": "ERVAS DE TERREIRO",
+  "theme": {
+   "bg1": [
+    14,
+    40,
+    18
+   ],
+   "bg2": [
+    2,
+    6,
+    3
+   ],
+   "accent": [
+    150,
+    210,
+    110
+   ]
+  },
+  "scenes": [
+   {
+    "big": {
+     "text": "vaso das\n7 ervas",
+     "size": 140
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "alecrim · alfazema\narruda · espada\ncomigo-ninguém-pode\nguiné · manjericão",
+     "size": 72
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "arruda",
+     "size": 170
+    },
+    "small": {
+     "text": "a erva dos pretos-velhos"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "não é chá",
+     "size": 160
+    },
+    "small": {
+     "text": "arruda e guiné são tóxicas\ne podem provocar aborto"
+    },
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "fica no vaso",
+     "size": 130
+    },
+    "c": 9
+   },
+   {
+    "big": {
+     "text": "tem na tua\nporta?",
+     "size": 120
+    },
+    "c": 10
+   }
+  ]
+ },
+ "L17": {
+  "title": "O tarô mais antigo",
+  "tag": "CARTAS NA MESA",
+  "scenes": [
+   {
+    "big": {
+     "text": "presente de\ncasamento",
+     "size": 120
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Milão\n1441",
+     "size": 150
+    },
+    "small": {
+     "text": "Visconti · Sforza"
+    },
+    "c": 1
+   },
+   {
+    "cards": [
+     "RWS_Tarot_21",
+     "XXI_LE_MONDE"
+    ],
+    "label": "pintadas à mão, sobre ouro",
+    "c": 3
+   },
+   {
+    "big": {
+     "text": "239 cartas",
+     "size": 160
+    },
+    "small": {
+     "text": "de 11 baralhos"
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "sumiram:\no Diabo e a Torre",
+     "size": 100
+    },
+    "c": 6
+   },
+   {
+    "cards": [
+     "XV_LE_DIABLE",
+     "XVI_LA_MAISON"
+    ],
+    "label": "Tu sabia?",
+    "c": 7
+   }
+  ]
+ },
+ "L18": {
+  "title": "O tarô de Carlos VI",
+  "tag": "CARTAS NA MESA",
+  "scenes": [
+   {
+    "big": {
+     "text": "o tarô\nmais antigo?",
+     "size": 120
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "1392",
+     "size": 230
+    },
+    "small": {
+     "text": "Carlos VI · Gringonneur"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "\"tarô de\nCarlos VI\"",
+     "size": 120
+    },
+    "c": 4
+   },
+   {
+    "big": {
+     "text": "italianas\nséculo XV",
+     "size": 120
+    },
+    "small": {
+     "text": "cem anos mais novas"
+    },
+    "c": 5
+   },
+   {
+    "cards": [
+     "LE_MAT",
+     "I_LE_BATELEUR"
+    ],
+    "label": "o nome errado ficou",
+    "c": 7
+   }
+  ]
+ },
+ "L19": {
+  "title": "Calvino e o tarô",
+  "tag": "CARTAS NA MESA",
+  "scenes": [
+   {
+    "big": {
+     "text": "um romance\nde tarô",
+     "size": 120
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Italo Calvino",
+     "size": 120
+    },
+    "small": {
+     "text": "O Castelo dos Destinos Cruzados"
+    },
+    "c": 1
+   },
+   {
+    "big": {
+     "text": "perderam\na voz",
+     "size": 140
+    },
+    "c": 3
+   },
+   {
+    "cards": [
+     "RWS_Tarot_10",
+     "X_LA_ROUE",
+     "RWS_Tarot_00"
+    ],
+    "label": "contando histórias com cartas",
+    "c": 5
+   },
+   {
+    "big": {
+     "text": "as cartas\nnão adivinham.\nelas contam.",
+     "size": 95
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "Que história\nas tuas cartas\ncontariam?",
+     "size": 90
+    },
+    "c": 8
+   }
+  ]
+ },
+ "L20": {
+  "title": "Jodorowsky lê de graça",
+  "tag": "CARTAS NA MESA",
+  "scenes": [
+   {
+    "big": {
+     "text": "nunca cobrou",
+     "size": 130
+    },
+    "small": {
+     "text": "Alejandro Jodorowsky"
+    },
+    "c": 0
+   },
+   {
+    "big": {
+     "text": "Santiago\ndo Chile",
+     "size": 130
+    },
+    "small": {
+     "text": "a sopa da Marie"
+    },
+    "c": 2
+   },
+   {
+    "big": {
+     "text": "tarô =\ngenerosidade",
+     "size": 120
+    },
+    "c": 5
+   },
+   {
+    "cards": [
+     "13_XIII",
+     "RWS_Tarot_14"
+    ],
+    "label": "Marselha restaurado · Camoin",
+    "c": 6
+   },
+   {
+    "big": {
+     "text": "1760 → 1997",
+     "size": 140
+    },
+    "c": 7
+   },
+   {
+    "big": {
+     "text": "Tu cobraria?",
+     "size": 130
+    },
+    "c": 8
+   }
+  ]
+ },
+ "Z01": {
+  "title": "Zé Pelintra não é um só",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Zé Pelintra\nnão é um só",
+     "size": 120
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "uma falange\ninteira",
+     "size": 130
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "cada casa,\num Zé",
+     "size": 130
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "das Almas · do Morro\nda Encruzilhada",
+     "size": 85
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "Zé Navalha\nCamisa Preta",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "as malandras",
+     "size": 140
+    },
+    "small": {
+     "text": "Maria Navalha · Risca de Giz"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual Zé chega\nna tua casa?",
+     "size": 95
+    }
+   }
+  ]
+ },
+ "Z02": {
+  "title": "Malandro ou marginal?",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "pelintra:\n\"pobre que quer\nse mostrar\"",
+     "size": 90
+    },
+    "small": {
+     "text": "segundo o dicionário"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "o preconceito\njá vem na palavra",
+     "size": 95
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "malandragem\n≠ enganar",
+     "size": 110
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "jogo de\ncintura",
+     "size": 140
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "quem a sociedade\nempurrou pra margem",
+     "size": 85
+    },
+    "small": {
+     "text": "Marcel Oliveira"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "malandro dá a\nvolta por cima",
+     "size": 100
+    }
+   },
+   {
+    "c": 10,
+    "big": {
+     "text": "Salve a\nmalandragem!",
+     "size": 120
+    }
+   }
+  ]
+ },
+ "Z03": {
+  "title": "Exu, baiano ou mestre?",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Exu?\nBaiano?\nMalandro?",
+     "size": 120
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "mestre\nda Jurema",
+     "size": 130
+    },
+    "small": {
+     "text": "a raiz"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "esquerda",
+     "size": 150
+    },
+    "small": {
+     "text": "como Exu"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "direita",
+     "size": 150
+    },
+    "small": {
+     "text": "na linha dos baianos"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "linha dos\nmalandros",
+     "size": 120
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "muitos Zés,\numa falange",
+     "size": 110
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "e na tua\ncasa?",
+     "size": 130
+    }
+   }
+  ]
+ },
+ "Z04": {
+  "title": "O que diz a roupa de seu Zé",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "nada ali é\nsó enfeite",
+     "size": 120
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "terno\nbranco",
+     "size": 150
+    },
+    "small": {
+     "text": "paz e elegância"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "vermelho",
+     "size": 150
+    },
+    "small": {
+     "text": "força, vida e paixão"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "chapéu\npanamá",
+     "size": 140
+    },
+    "small": {
+     "text": "a marca do malandro"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "sapato\nbicolor",
+     "size": 140
+    },
+    "small": {
+     "text": "vermelho e branco"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "bengala",
+     "size": 150
+    },
+    "small": {
+     "text": "apoio e firmeza"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual é a\ncara dele?",
+     "size": 120
+    }
+   }
+  ]
+ },
+ "Z05": {
+  "title": "O advogado dos pobres",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "o advogado\ndos pobres",
+     "size": 130
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "do lado de quem\nninguém defende",
+     "size": 95
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "defensor das\nmulheres da noite",
+     "size": 100
+    },
+    "small": {
+     "text": "N. A. Molina"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "levanta quem\nchega derrubado",
+     "size": 100
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "firme, mas\ncom carinho",
+     "size": 110
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "filho de Zé\nnão cai",
+     "size": 130
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "Salve\nseu Zé!",
+     "size": 150
+    }
+   }
+  ]
+ },
+ "Z06": {
+  "title": "Por que tinham medo dele",
+  "tag": "SEU ZÉ PELINTRA",
+  "theme": {
+   "bg1": [
+    34,
+    30,
+    32
+   ],
+   "bg2": [
+    5,
+    4,
+    5
+   ],
+   "accent": [
+    232,
+    52,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "medo de\nZé Pelintra?",
+     "size": 130
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "\"perigoso\ne sem lei\"",
+     "size": 120
+    },
+    "small": {
+     "text": "o que Marcel Oliveira ouviu"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "respeitou\ne seguiu",
+     "size": 120
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "anos depois:\num templo",
+     "size": 110
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "preconceito\n+ médium\ndespreparado",
+     "size": 95
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "luz, alegria\ne trabalho",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "e tu?",
+     "size": 170
+    }
+   }
+  ]
+ },
+ "D01": {
+  "title": "Iansã e Santa Bárbara",
+  "tag": "DEZEMBRO DOS ORIXÁS 1/3",
+  "theme": {
+   "bg1": [
+    92,
+    14,
+    20
+   ],
+   "bg2": [
+    14,
+    2,
+    4
+   ],
+   "accent": [
+    240,
+    70,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "4 de dezembro",
+     "size": 140
+    },
+    "small": {
+     "text": "vermelho e branco"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Santa Bárbara\né Iansã?",
+     "size": 120
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "o raio",
+     "size": 200
+    },
+    "small": {
+     "text": "segundo a tradição católica"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "Oyá",
+     "size": 220
+    },
+    "small": {
+     "text": "ventos, tempestades e raios"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "a santa do raio\npra louvar\na dona do raio",
+     "size": 95
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "Pelourinho",
+     "size": 150
+    },
+    "small": {
+     "text": "abre o ciclo de festas da Bahia"
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "na tua casa\né assim?",
+     "size": 120
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "parte 1 de 3",
+     "size": 140
+    },
+    "small": {
+     "text": "segue pra ver Oxum · Eparrei!"
+    }
+   }
+  ]
+ },
+ "D02": {
+  "title": "Oxum e a Conceição",
+  "tag": "DEZEMBRO DOS ORIXÁS 2/3",
+  "theme": {
+   "bg1": [
+    96,
+    70,
+    8
+   ],
+   "bg2": [
+    16,
+    10,
+    1
+   ],
+   "accent": [
+    250,
+    200,
+    60
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "8 de dezembro",
+     "size": 140
+    },
+    "small": {
+     "text": "Nossa Senhora da Conceição"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Conceição\nda Praia",
+     "size": 140
+    },
+    "small": {
+     "text": "padroeira da Bahia"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Oxum",
+     "size": 220
+    },
+    "small": {
+     "text": "águas doces, ouro e amor"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "ou Iemanjá?",
+     "size": 150
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "cada casa tem\nseu fundamento",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "na tua, dia 8\né de quem?",
+     "size": 115
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "parte 2 de 3",
+     "size": 140
+    },
+    "small": {
+     "text": "segue pra ver a próxima · Ora Yê Yê Ô!"
+    }
+   }
+  ]
+ },
+ "D03": {
+  "title": "Atacaram teu terreiro?",
+  "tag": "RESPEITA MEU TERREIRO",
+  "theme": {
+   "bg1": [
+    30,
+    30,
+    36
+   ],
+   "bg2": [
+    4,
+    4,
+    6
+   ],
+   "accent": [
+    255,
+    190,
+    40
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "uma bomba\nno telhado",
+     "size": 130
+    },
+    "small": {
+     "text": "Zona Norte do Rio · nov/2026"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "+100 pessoas\nna sessão",
+     "size": 120
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "racismo\nreligioso",
+     "size": 150
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "é crime",
+     "size": 200
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "1. segurança",
+     "size": 140
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "2. registra tudo",
+     "size": 125
+    },
+    "small": {
+     "text": "foto · vídeo · testemunha"
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "3. B.O.\n+ Disque 100",
+     "size": 125
+    },
+    "small": {
+     "text": "gratuito"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "silêncio protege\nquem ataca",
+     "size": 105
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "manda pro grupo\ndo teu terreiro",
+     "size": 105
+    },
+    "small": {
+     "text": "Axé pra todas as casas!"
+    }
+   }
+  ]
+ },
+ "D04": {
+  "title": "A Umbanda que bebe do Candomblé",
+  "tag": "TU SABIA?",
+  "theme": {
+   "bg1": [
+    20,
+    60,
+    40
+   ],
+   "bg2": [
+    4,
+    18,
+    10
+   ],
+   "accent": [
+    240,
+    220,
+    120
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Umbanda que bebe\ndo Candomblé?",
+     "size": 110
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Omolocô",
+     "size": 190
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Rio de Janeiro\nséculo XX",
+     "size": 120
+    },
+    "small": {
+     "text": "Tata Tancredo da Silva Pinto"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "raiz banto\nAngola",
+     "size": 140
+    },
+    "small": {
+     "text": "atabaque • cantiga • orixá"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "caboclo\npreto velho\nexu",
+     "size": 120
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "uma ponte",
+     "size": 170
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "cada casa tem\nseu fundamento",
+     "size": 110
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "na tua casa\ntem Omolocô?",
+     "size": 115
+    },
+    "small": {
+     "text": "segue pra série sobre as umbandas"
+    }
+   }
+  ]
+ },
+ "D05": {
+  "title": "Zé Pelintra: direita ou esquerda?",
+  "tag": "SALVE SEU ZÉ",
+  "theme": {
+   "bg1": [
+    40,
+    40,
+    48
+   ],
+   "bg2": [
+    8,
+    8,
+    10
+   ],
+   "accent": [
+    235,
+    40,
+    50
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "direita ou\nesquerda?",
+     "size": 150
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "depende\nda casa",
+     "size": 170
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Catimbó\ne Jurema",
+     "size": 150
+    },
+    "small": {
+     "text": "mestre de cura e conselho"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "linha dos\nmalandros",
+     "size": 140
+    },
+    "small": {
+     "text": "muitas casas: direita"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "pela esquerda",
+     "size": 140
+    },
+    "small": {
+     "text": "junto de exus e pombagiras"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "nas duas",
+     "size": 180
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "nenhuma\nestá errada",
+     "size": 140
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "terno branco\nchapéu\npalavra firme",
+     "size": 110
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "na tua casa\nele vem de que lado?",
+     "size": 100
+    },
+    "small": {
+     "text": "Salve seu Zé!"
+    }
+   }
+  ]
+ },
+ "D06": {
+  "title": "Pombagira não é mulher da vida",
+  "tag": "DESMENTINDO MITO",
+  "theme": {
+   "bg1": [
+    110,
+    10,
+    30
+   ],
+   "bg2": [
+    25,
+    0,
+    6
+   ],
+   "accent": [
+    255,
+    200,
+    80
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Pombagira não é\nmulher da vida",
+     "size": 110
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "isso é\npreconceito",
+     "size": 160
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "energia feminina\nda esquerda",
+     "size": 115
+    },
+    "small": {
+     "text": "ligada a Exu"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "caminho\nproteção\namor-próprio",
+     "size": 120
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "casa séria não\namarra ninguém",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "livre-arbítrio\né sagrado",
+     "size": 125
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "força de mulher",
+     "size": 140
+    },
+    "small": {
+     "text": "que não abaixa a cabeça"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "qual pombagira\nchega na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Pombagira!"
+    }
+   }
+  ]
+ },
+ "X01": {
+  "title": "Maria Padilha não é uma só",
+  "tag": "SÉRIE DA ESQUERDA",
+  "theme": {
+   "bg1": [
+    110,
+    10,
+    30
+   ],
+   "bg2": [
+    25,
+    0,
+    6
+   ],
+   "accent": [
+    255,
+    200,
+    80
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Maria Padilha\nnão é uma só",
+     "size": 120
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "uma falange",
+     "size": 170
+    },
+    "small": {
+     "text": "Umbanda e Quimbanda"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "muitos espíritos\nmesma vibração",
+     "size": 110
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "das Almas\ndo Cabaré\ndas Sete\nEncruzilhadas",
+     "size": 105
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "cada uma tem\nsua estrada",
+     "size": 125
+    },
+    "small": {
+     "text": "os nomes mudam de casa pra casa"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "Maria de Padilla\nCastela, séc. XIV",
+     "size": 105
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "entidade de trabalho",
+     "size": 110
+    },
+    "small": {
+     "text": "não personagem de novela"
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "caminho\nproteção\ncoragem",
+     "size": 130
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual Padilha\nchega na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Maria Padilha!"
+    }
+   }
+  ]
+ },
+ "X02": {
+  "title": "Exu Tranca-Ruas",
+  "tag": "SÉRIE DA ESQUERDA",
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "por que ele\ntranca a rua?",
+     "size": 125
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Tranca-Ruas",
+     "size": 170
+    },
+    "small": {
+     "text": "um dos exus mais respeitados"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "fecha o caminho\ndo mal",
+     "size": 125
+    },
+    "small": {
+     "text": "e guarda a passagem"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "linha de Ogum",
+     "size": 150
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "guardião",
+     "size": 180
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "não é demônio",
+     "size": 150
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "isso é\npreconceito",
+     "size": 150
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "ele não tranca\no teu caminho",
+     "size": 115
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "tranca o que\nvem contra ele",
+     "size": 115
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "cada casa tem\nseu fundamento",
+     "size": 110
+    }
+   },
+   {
+    "c": 10,
+    "big": {
+     "text": "na tua casa ele\ntrabalha com\nqual orixá?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Exu!"
+    }
+   }
+  ]
+ },
+ "X03": {
+  "title": "Maria Navalha",
+  "tag": "SÉRIE DOS MALANDROS",
+  "theme": {
+   "bg1": [
+    40,
+    40,
+    48
+   ],
+   "bg2": [
+    8,
+    8,
+    10
+   ],
+   "accent": [
+    235,
+    40,
+    50
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "nem todo malandro\né homem",
+     "size": 115
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "chapéu\nlenço\nnavalha",
+     "size": 140
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Maria Navalha",
+     "size": 160
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "boemia carioca",
+     "size": 140
+    },
+    "small": {
+     "text": "ruas e rodas de samba da Lapa"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "a navalha é\ndefesa",
+     "size": 140
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "linha de\nseu Zé Pelintra",
+     "size": 120
+    },
+    "small": {
+     "text": "conselho • alegria • firmeza"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "direita ou\nesquerda?",
+     "size": 140
+    },
+    "small": {
+     "text": "depende da casa"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "jogo de cintura\npra sobreviver",
+     "size": 110
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "Maria Navalha já\nchegou na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Salve a malandragem!"
+    }
+   }
+  ]
+ },
+ "E01": {
+  "title": "Exu Caveira",
+  "tag": "SÉRIE DA ESQUERDA",
+  "theme": {
+   "bg1": [
+    45,
+    40,
+    48
+   ],
+   "bg2": [
+    6,
+    5,
+    8
+   ],
+   "accent": [
+    235,
+    235,
+    235
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Exu Caveira\nnão é do mal",
+     "size": 125
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "guardião\nda calunga",
+     "size": 140
+    },
+    "small": {
+     "text": "o cemitério"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "linha de Omolu",
+     "size": 140
+    },
+    "small": {
+     "text": "em muitas casas"
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "a caveira\nassusta?",
+     "size": 150
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "todo mundo\nvai passar por lá",
+     "size": 110
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "trabalha\ncom as almas",
+     "size": 135
+    },
+    "small": {
+     "text": "desfaz o que foi feito pra prejudicar"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "respeito,\nnão medo",
+     "size": 150
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "cada casa tem\nseu fundamento",
+     "size": 110
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "na tua casa ele\ntrabalha com\nqual orixá?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Exu Caveira!"
+    }
+   }
+  ]
+ },
+ "E02": {
+  "title": "Pombagira Cigana",
+  "tag": "SÉRIE DA ESQUERDA",
+  "theme": {
+   "bg1": [
+    120,
+    20,
+    40
+   ],
+   "bg2": [
+    30,
+    2,
+    10
+   ],
+   "accent": [
+    255,
+    205,
+    90
+   ]
+  },
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "nem toda cigana\né pombagira",
+     "size": 115
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Povo Cigano",
+     "size": 160
+    },
+    "small": {
+     "text": "linha própria, pela direita"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Pombagira Cigana",
+     "size": 120
+    },
+    "small": {
+     "text": "na esquerda, junto de Exu"
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "saia rodada\nlenço\npandeiro",
+     "size": 125
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "por isso\ntanta confusão",
+     "size": 125
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "cura\nprosperidade\ncaminho",
+     "size": 125
+    },
+    "small": {
+     "text": "Povo Cigano"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "proteção\namor-próprio\ncorte",
+     "size": 125
+    },
+    "small": {
+     "text": "Pombagira Cigana"
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "cada casa tem\nseu fundamento",
+     "size": 110
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "na tua casa ela\nvem de que lado?",
+     "size": 105
+    },
+    "small": {
+     "text": "Optchá! Laroyê!"
+    }
+   }
+  ]
+ },
+ "T01": {
+  "title": "Carta do dia: O Louco",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "O Louco"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano zero",
+     "size": 150
+    },
+    "small": {
+     "text": "começo ou fim da jornada"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "LE_MAT"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_00"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "começo\nliberdade\ncoragem",
+     "size": 130
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "invertido:\nimprudência",
+     "size": 125
+    },
+    "small": {
+     "text": "o salto sem olhar"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "não é sobre\nser maluco",
+     "size": 130
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "confiar no caminho\nantes de ver o mapa",
+     "size": 100
+    },
+    "noimg": true
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "que salto tu\ntá adiando?",
+     "size": 120
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    }
+   }
+  ]
+ },
+ "S01": {
+  "title": "Exu Marabô",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Exu Marabô",
+     "size": 170
+    },
+    "small": {
+     "text": "o mais elegante?"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "capa\ncartola\npostura de lorde",
+     "size": 115
+    },
+    "noimg": true
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "linha de Oxóssi",
+     "size": 135
+    },
+    "small": {
+     "text": "em muitas casas"
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "acha o\ncaminho certo",
+     "size": 130
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "caminho\nnegócios\nproteção",
+     "size": 125
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "elegância\né respeito",
+     "size": 140
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "não é o diabo",
+     "size": 140
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "guardião\nda lei",
+     "size": 150
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "seu Marabô já chegou\nna tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Exu Marabô!"
+    }
+   },
+   {
+    "c": 10,
+    "big": {
+     "text": "Maria Mulambo",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  }
+ },
+ "S02": {
+  "title": "Os baianos da Umbanda",
+  "tag": "SALVE OS BAIANOS",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "fala arrastado\ne chega rindo",
+     "size": 120
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "linha dos baianos",
+     "size": 120
+    },
+    "small": {
+     "text": "Bahia e Nordeste"
+    },
+    "noimg": true
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "trabalho\nfeira\nsanto",
+     "size": 130
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "chapéu de palha",
+     "size": 130
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "firme pra desmanchar\ndemanda",
+     "size": 105
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "entre a direita\ne a esquerda",
+     "size": 115
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "coco\nfarofa\nconversa",
+     "size": 130
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual baiano chega\nna tua casa?",
+     "size": 105
+    },
+    "small": {
+     "text": "Salve os baianos!"
+    }
+   }
+  ],
+  "theme": {
+   "bg1": [
+    40,
+    40,
+    48
+   ],
+   "bg2": [
+    8,
+    8,
+    10
+   ],
+   "accent": [
+    235,
+    40,
+    50
+   ]
+  }
+ },
+ "S03": {
+  "title": "Maria Mulambo",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Maria Mulambo",
+     "size": 150
+    },
+    "small": {
+     "text": "nome de trapo?"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "mulambo =\npano velho",
+     "size": 130
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "rica que\nperdeu tudo",
+     "size": 130
+    },
+    "small": {
+     "text": "uma das histórias"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "dava o que tinha\npros pobres",
+     "size": 110
+    },
+    "small": {
+     "text": "outra versão"
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "nenhuma versão\né a oficial",
+     "size": 115
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "riqueza não\nestá na roupa",
+     "size": 120
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "amor-próprio\ncaminho\ncura",
+     "size": 125
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "Maria Mulambo chega\nna tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Maria Mulambo!"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "Exu Mirim",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    110,
+    10,
+    30
+   ],
+   "bg2": [
+    25,
+    0,
+    6
+   ],
+   "accent": [
+    255,
+    200,
+    80
+   ]
+  }
+ },
+ "S04": {
+  "title": "Exu Mirim",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Exu Mirim não é\ncriança do mal",
+     "size": 115
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "linha dos\nexus mirins",
+     "size": 130
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "rápidos\nbrincalhões\nsem papas na língua",
+     "size": 100
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "o trabalho\né sério",
+     "size": 150
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "desfaz o que\nestá escondido",
+     "size": 115
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "leveza pra tratar\ncoisa pesada",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "Exu Mirim\nnão é Erê",
+     "size": 140
+    }
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "Erê",
+     "size": 190
+    },
+    "small": {
+     "text": "energia infantil, na direita"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "tem gira de\nExu Mirim na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê, Exu Mirim!"
+    }
+   },
+   {
+    "c": 10,
+    "big": {
+     "text": "Sete\nEncruzilhadas",
+     "size": 115
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  }
+ },
+ "S05": {
+  "title": "Marinheiros na Umbanda",
+  "tag": "LINHAS DA UMBANDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "por que ele chega\nbalançando?",
+     "size": 115
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "marinheiros",
+     "size": 160
+    },
+    "small": {
+     "text": "pescadores, marujos, gente do cais"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "o balanço\nlembra o navio",
+     "size": 120
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "não é bebida",
+     "size": 140
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "águas de Iemanjá",
+     "size": 125
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "descarrego",
+     "size": 160
+    },
+    "small": {
+     "text": "como a onda leva a areia"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "alegres\ncontadores\nde história",
+     "size": 115
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "os marinheiros chegam\nna tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Salve os marinheiros!"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "Obaluaê e\nSão Lázaro",
+     "size": 115
+    },
+    "small": {
+     "text": "amanhã 12h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    10,
+    40,
+    80
+   ],
+   "bg2": [
+    2,
+    8,
+    20
+   ],
+   "accent": [
+    180,
+    230,
+    255
+   ]
+  }
+ },
+ "S06": {
+  "title": "Exu Sete Encruzilhadas",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "não é o caboclo\nque fundou a Umbanda",
+     "size": 100
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "confusão\npelo nome",
+     "size": 140
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Caboclo das\nSete Encruzilhadas",
+     "size": 110
+    },
+    "small": {
+     "text": "1908, Zélio de Moraes"
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "Exu Sete\nEncruzilhadas",
+     "size": 125
+    },
+    "small": {
+     "text": "na esquerda"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "dono dos\ncruzamentos",
+     "size": 130
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "cada encruzilhada\né uma escolha",
+     "size": 110
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "decisão\nabertura\nproteção",
+     "size": 125
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "seu Sete Encruzilhadas\nchega na tua casa?",
+     "size": 95
+    },
+    "small": {
+     "text": "Laroyê, Exu!"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "os boiadeiros",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  }
+ },
+ "S07": {
+  "title": "Obaluaê e São Lázaro",
+  "tag": "DEZEMBRO DOS ORIXÁS · PARTE 3",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "17 de dezembro",
+     "size": 140
+    },
+    "small": {
+     "text": "dia de Obaluaê?"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "São Lázaro",
+     "size": 160
+    },
+    "small": {
+     "text": "sincretismo"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "o pobre coberto\nde feridas",
+     "size": 115
+    },
+    "small": {
+     "text": "parábola do Evangelho"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "feridas cobertas\npela palha",
+     "size": 115
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "doença\ncura\ninclusão",
+     "size": 130
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "pipoca",
+     "size": 180
+    },
+    "small": {
+     "text": "a flor do velho"
+    },
+    "noimg": true
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "Olubajé",
+     "size": 180
+    },
+    "small": {
+     "text": "o banquete de Omolu"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "tem festa pra Obaluaê\nno dia 17?",
+     "size": 100
+    },
+    "small": {
+     "text": "Atotô!"
+    }
+   }
+  ],
+  "theme": {
+   "bg1": [
+    70,
+    50,
+    25
+   ],
+   "bg2": [
+    15,
+    10,
+    4
+   ],
+   "accent": [
+    240,
+    210,
+    150
+   ]
+  }
+ },
+ "S08": {
+  "title": "Boiadeiros",
+  "tag": "LINHAS DA UMBANDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "estalando\no chicote",
+     "size": 140
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "boiadeiros",
+     "size": 170
+    },
+    "small": {
+     "text": "vaqueiros do sertão"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "sol\ncouro\nestrada",
+     "size": 140
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "não é pra\nbater em ninguém",
+     "size": 115
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "conduz os espíritos\nperdidos",
+     "size": 110
+    },
+    "small": {
+     "text": "como uma boiada"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "firme\ndireto",
+     "size": 150
+    },
+    "small": {
+     "text": "descarrego"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "Oxóssi ou Iansã",
+     "size": 125
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "os boiadeiros chegam\nna tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Salve os boiadeiros!"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "Rosa Caveira",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    70,
+    50,
+    25
+   ],
+   "bg2": [
+    15,
+    10,
+    4
+   ],
+   "accent": [
+    240,
+    210,
+    150
+   ]
+  }
+ },
+ "S09": {
+  "title": "Preto velho e o cachimbo",
+  "tag": "LINHAS DA UMBANDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "por que ele fuma\ncachimbo?",
+     "size": 115
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "não é vício",
+     "size": 150
+    },
+    "noimg": true
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "defumação",
+     "size": 160
+    },
+    "small": {
+     "text": "limpa o ambiente e a pessoa"
+    },
+    "noimg": true
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "sopra e tira\no que pesa",
+     "size": 120
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "sabedoria\npaciência",
+     "size": 130
+    },
+    "small": {
+     "text": "antigos escravizados"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "banquinho\ncafé\nhistória",
+     "size": 125
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "ninguém sai igual",
+     "size": 125
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual preto velho\nchega na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Adorei as almas!"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "Exu no Candomblé\ne na Umbanda",
+     "size": 115
+    },
+    "small": {
+     "text": "amanhã 12h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    20,
+    60,
+    40
+   ],
+   "bg2": [
+    4,
+    18,
+    10
+   ],
+   "accent": [
+    240,
+    220,
+    120
+   ]
+  }
+ },
+ "S10": {
+  "title": "Pombagira Rosa Caveira",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Rosa Caveira",
+     "size": 160
+    },
+    "small": {
+     "text": "a pombagira da calunga"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "junto de\nExu Caveira",
+     "size": 130
+    },
+    "small": {
+     "text": "em muitas casas"
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "beleza e fim\nlado a lado",
+     "size": 120
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "linha de Omolu",
+     "size": 135
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "fecha ciclo",
+     "size": 160
+    },
+    "small": {
+     "text": "corta o que já morreu"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "medo do nome?",
+     "size": 140
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "guarda a\núltima porta",
+     "size": 125
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "Rosa Caveira chega\nna tua casa?",
+     "size": 105
+    },
+    "small": {
+     "text": "Laroyê, Rosa Caveira!"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "o marafo\nde Exu",
+     "size": 115
+    },
+    "small": {
+     "text": "amanhã 21h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    110,
+    10,
+    30
+   ],
+   "bg2": [
+    25,
+    0,
+    6
+   ],
+   "accent": [
+    255,
+    200,
+    80
+   ]
+  }
+ },
+ "S11": {
+  "title": "Exu no Candomblé e na Umbanda",
+  "tag": "EXU NÃO É O DIABO • PARTE 2",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Exu do Candomblé\nx Exu da Umbanda",
+     "size": 105
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "em muitas casas,\nnão",
+     "size": 130
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "Exu orixá",
+     "size": 160
+    },
+    "small": {
+     "text": "mensageiro, primeiro a comer"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "sem ele\nnada chega",
+     "size": 140
+    },
+    "noimg": true
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "exus\nespíritos",
+     "size": 150
+    },
+    "small": {
+     "text": "Tranca-Ruas, Marabô, Caveira"
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "guardiões",
+     "size": 160
+    },
+    "small": {
+     "text": "na esquerda"
+    },
+    "noimg": true
+   },
+   {
+    "c": 7,
+    "big": {
+     "text": "Exu não\né o diabo",
+     "size": 150
+    },
+    "small": {
+     "text": "isso é preconceito"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "orixá, guardião\nou os dois?",
+     "size": 115
+    },
+    "small": {
+     "text": "Laroyê!"
+    },
+    "noimg": true
+   }
+  ],
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  }
+ },
+ "S12": {
+  "title": "Marafo",
+  "tag": "SÉRIE DA ESQUERDA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "por que Exu\npede marafo?",
+     "size": 120
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "marafo =\ncachaça",
+     "size": 140
+    }
+   },
+   {
+    "c": 2,
+    "big": {
+     "text": "elemento\nde trabalho",
+     "size": 135
+    },
+    "small": {
+     "text": "não festa"
+    }
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "fogo e terra",
+     "size": 150
+    },
+    "small": {
+     "text": "vem da cana e queima"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "firmar\nlimpar\ndespachar",
+     "size": 125
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "entidade séria\nnão fica bêbada",
+     "size": 110
+    },
+    "noimg": true
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "saúde\nprimeiro",
+     "size": 150
+    },
+    "noimg": true
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "o marafo faz parte\nda gira na tua casa?",
+     "size": 100
+    },
+    "small": {
+     "text": "Laroyê!"
+    }
+   }
+  ],
+  "theme": {
+   "bg1": [
+    60,
+    10,
+    10
+   ],
+   "bg2": [
+    10,
+    0,
+    0
+   ],
+   "accent": [
+    230,
+    230,
+    230
+   ]
+  }
+ },
+ "T02": {
+  "title": "Carta do dia: O Mago",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "O Mago"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano um",
+     "size": 160
+    },
+    "small": {
+     "text": "a primeira carta numerada"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "I_LE_BATELEUR"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_01"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "começo\niniciativa\nrecursos",
+     "size": 125
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "invertido:\ntruque",
+     "size": 140
+    },
+    "small": {
+     "text": "ou talento parado"
+    },
+    "noimg": true
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "a ferramenta\ntá na tua mão",
+     "size": 115
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual talento tu tá\ndeixando parado?",
+     "size": 105
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "A Papisa",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T03": {
+  "title": "Carta do dia: A Papisa",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "A Papisa"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Alta Sacerdotisa",
+     "size": 120
+    },
+    "small": {
+     "text": "no Rider-Waite-Smith"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "II_LA_PAPESSE"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_02"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "intuição\nsilêncio\nsaber",
+     "size": 125
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "a hora certa",
+     "size": 150
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertida:\nsegredo demais",
+     "size": 120
+    },
+    "small": {
+     "text": "ou intuição ignorada"
+    },
+    "noimg": true
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "qual intuição tu\ndeixou passar?",
+     "size": 110
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "A Imperatriz",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T04": {
+  "title": "Carta do dia: A Imperatriz",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "A Imperatriz"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano três",
+     "size": 160
+    },
+    "small": {
+     "text": "a carta da criação"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "RWS_Tarot_03"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "tudo cresce",
+     "size": 160
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "fertilidade\nabundância\ncuidado",
+     "size": 120
+    },
+    "noimg": true
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "projeto\nideia\ncriação",
+     "size": 130
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertida:\nbloqueio",
+     "size": 140
+    },
+    "small": {
+     "text": "ou cuidar de todos menos de ti"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "o que tu quer fazer\nnascer agora?",
+     "size": 105
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "O Imperador",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T05": {
+  "title": "Carta do dia: O Imperador",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "O Imperador"
+    }
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano quatro",
+     "size": 150
+    },
+    "small": {
+     "text": "o número da estrutura"
+    },
+    "noimg": true
+   },
+   {
+    "c": 2,
+    "cards": [
+     "IIII-L"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_04"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "ordem\nlimite\nresponsabilidade",
+     "size": 115
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "comando da\nprópria vida",
+     "size": 125
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertido:\nrigidez",
+     "size": 140
+    },
+    "small": {
+     "text": "ou falta de chão"
+    },
+    "noimg": true
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "que regra tu\nprecisa colocar?",
+     "size": 110
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "O Papa",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T06": {
+  "title": "Carta do dia: O Papa",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "O Papa"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "Hierofante",
+     "size": 150
+    },
+    "small": {
+     "text": "no Rider-Waite-Smith"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "V_LE_PAPE"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_05"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "tradição\nensinamento\nmestre",
+     "size": 120
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "professor\nmais velho\ncomunidade",
+     "size": 115
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertido:\ndogma",
+     "size": 140
+    },
+    "small": {
+     "text": "ou vontade de romper"
+    },
+    "noimg": true
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "quem foi o teu\ngrande mestre?",
+     "size": 110
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    },
+    "noimg": true
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "A Roda\nda Fortuna",
+     "size": 115
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T07": {
+  "title": "Carta do dia: A Roda da Fortuna",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "A Roda da Fortuna"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano dez",
+     "size": 160
+    },
+    "small": {
+     "text": "a carta dos ciclos"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "X_LA_ROUE"
+    ],
+    "label": "Marselha (Conver, 1760)"
+   },
+   {
+    "c": 3,
+    "cards": [
+     "RWS_Tarot_10"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "mudança\nsorte\nciclo",
+     "size": 130
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "tudo que desce\num dia sobe",
+     "size": 115
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertida:\nresistência",
+     "size": 125
+    },
+    "small": {
+     "text": "à mudança que já começou"
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "que ciclo tá virando\nna tua vida?",
+     "size": 105
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    }
+   },
+   {
+    "c": 9,
+    "big": {
+     "text": "O Eremita",
+     "size": 130
+    },
+    "small": {
+     "text": "amanhã 19h · segue pra não perder"
+    },
+    "noimg": true
+   }
+  ]
+ },
+ "T08": {
+  "title": "Carta do dia: O Eremita",
+  "tag": "CARTA DO DIA",
+  "scenes": [
+   {
+    "c": 0,
+    "big": {
+     "text": "Carta do dia",
+     "size": 140
+    },
+    "small": {
+     "text": "O Eremita"
+    },
+    "noimg": true
+   },
+   {
+    "c": 1,
+    "big": {
+     "text": "arcano nove",
+     "size": 160
+    },
+    "small": {
+     "text": "o velho da lanterna"
+    }
+   },
+   {
+    "c": 2,
+    "cards": [
+     "RWS_Tarot_09"
+    ],
+    "label": "Rider-Waite-Smith (1909)"
+   },
+   {
+    "c": 3,
+    "big": {
+     "text": "não está perdido",
+     "size": 130
+    },
+    "small": {
+     "text": "se afastou pra enxergar"
+    }
+   },
+   {
+    "c": 4,
+    "big": {
+     "text": "busca interior\npausa\nconselho",
+     "size": 115
+    }
+   },
+   {
+    "c": 5,
+    "big": {
+     "text": "o mestre aparece",
+     "size": 125
+    },
+    "small": {
+     "text": "quando tu tá pronto"
+    }
+   },
+   {
+    "c": 6,
+    "big": {
+     "text": "invertido:\nisolamento",
+     "size": 130
+    }
+   },
+   {
+    "c": 8,
+    "big": {
+     "text": "tu precisa de uma\npausa agora?",
+     "size": 110
+    },
+    "small": {
+     "text": "segue pra série Carta do Dia"
+    }
+   }
+  ]
+ }
+}

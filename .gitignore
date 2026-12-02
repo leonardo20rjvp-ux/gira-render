@@ -1,0 +1,6 @@
+node_modules/
+remotion/out/
+remotion/public/img/raw/
+*.log
+.DS_Store
+Thumbs.db
