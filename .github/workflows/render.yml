@@ -14,7 +14,7 @@ on:
       - "leva3/*.txt"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: render
@@ -92,3 +92,18 @@ jobs:
           name: reels-${{ github.run_number }}
           path: remotion/out/*.mp4
           retention-days: 14
+
+      # Link publico e fixo pra API do Instagram buscar o video:
+      # https://github.com/<repo>/releases/download/midia/<CODIGO>.mp4
+      - name: Publicar os MP4 na release "midia"
+        if: steps.cod.outputs.lista != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view midia -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || \
+            gh release create midia -R "$GITHUB_REPOSITORY" --title "Midia da Gira" \
+              --notes "Videos renderizados para publicacao (link fixo por codigo)."
+          gh release upload midia remotion/out/*.mp4 -R "$GITHUB_REPOSITORY" --clobber
+          for f in remotion/out/*.mp4; do
+            echo "https://github.com/$GITHUB_REPOSITORY/releases/download/midia/$(basename "$f")"
+          done
